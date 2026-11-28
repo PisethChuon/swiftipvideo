@@ -25,8 +25,15 @@
 //     }
 // }
 
-var count = 5
-repeat {
-    print(count, terminator: " ")
-    count += 1
-} while count < 5
+// var count = 5
+// repeat {
+//     print(count, terminator: " ")
+//     count += 1
+// } while count < 5
+
+var seconds = 5
+while seconds > 0 {
+    print(seconds)
+    seconds -= 1
+}
+print("Blast off!")
