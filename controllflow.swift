@@ -31,9 +31,19 @@
 //     count += 1
 // } while count < 5
 
-var seconds = 5
-while seconds > 0 {
-    print(seconds)
-    seconds -= 1
+// var seconds = 5
+// while seconds > 0 {
+//     print(seconds)
+//     seconds -= 1
+// }
+// print("Blast off!")
+
+var current = 1
+var total = 0
+
+while current <= 4 {
+    total += current
+    current += 1
 }
-print("Blast off!")
+print("Total: \(total)")
+
