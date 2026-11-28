@@ -38,12 +38,22 @@
 // }
 // print("Blast off!")
 
-var current = 1
-var total = 0
+// var current = 1
+// var total = 0
 
-while current <= 4 {
-    total += current
-    current += 1
-}
-print("Total: \(total)")
+// while current <= 4 {
+//     total += current
+//     current += 1
+// }
+// print("Total: \(total)")
 
+var roll = 0
+var attempts = 0
+
+repeat {
+    roll = Int.random(in: 1...6)
+    attempts += 1
+    print("Rolled a \(roll)")
+} while roll != 6
+
+print("It took \(attempts) rolls to get a 6!")
