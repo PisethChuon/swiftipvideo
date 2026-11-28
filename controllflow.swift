@@ -1,5 +1,9 @@
-let numberOfLegs = ["spider": 8, "ant": 6, "cat": 4]
+// var n = 0
+// while n > 0 {
+//     print("Run once")
+// }
 
-for (animalName, legCount) in numberOfLegs {
-    print("\(animalName)s have \(legCount) legs")
-}
+var tries = 0
+repeat {
+    print("Try once")
+} while tries > 0
