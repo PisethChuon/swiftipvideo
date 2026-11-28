@@ -14,13 +14,19 @@
 //     remaining -= 1
 // }
 
-var attempts = 0
-var success = false
-while !success && attempts < 5 {
-    attempts += 1
-    print("Checking... #\(attempts)")
-    if attempts == 3 {
-        success = true
-        print("Success!")
-    }
-}
+// var attempts = 0
+// var success = false
+// while !success && attempts < 5 {
+//     attempts += 1
+//     print("Checking... #\(attempts)")
+//     if attempts == 3 {
+//         success = true
+//         print("Success!")
+//     }
+// }
+
+var count = 5
+repeat {
+    print(count, terminator: " ")
+    count += 1
+} while count < 5
