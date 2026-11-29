@@ -2,8 +2,7 @@
 
 let anotherCharacter: Character = "a"
 switch anotherCharacter {
-case "a":
-case "A":
+case "a", "A":
     print("The letter A")
     
 default:
