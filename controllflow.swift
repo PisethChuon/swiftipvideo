@@ -1,11 +1,10 @@
-let integerToDescribe = 5
-var description = "The number \(integerToDescribe) is"
-switch integerToDescribe {
-case 2, 3, 5, 7, 11, 13, 17, 19:
-    description += " a prime number, and also"
-    // fallthrough
-default:
-    description += " an integer."
+boxSearch: for box in 1...3 {
+    for item in 1...3 {
+        print("Checking Box \(box), Itemm \(item)")
+
+        if box == 2 && item == 2 {
+            print("Found it! Stopping everything.")
+            break boxSearch
+        }
+    }
 }
-print(description)
-// Prints "The number 5 is a prime number, and also an integer."
