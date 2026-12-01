@@ -1,11 +1,22 @@
-func printAndCount(string: String) -> Int {
-    print(string)
-    return string.count
+// func getUser() -> (firstName: String, age: Int) {
+//     return ("Taylor", 34)
+// }
+
+// let user = getUser()
+// print(user.firstName) // Output: Taylor
+// print(user.age)       // Output: 34
+
+func getUser(firstName: String, age: Int) -> (firstName: String, age: Int) {
+    return(firstName, age)
 }
-func printWithoutCounting(string: String) {
-    let _ = printAndCount(string: string)
-}
-printAndCount(string: "hello, world")
-// prints "hello, world" and returns a value of 12
-printWithoutCounting(string: "hello, world")
-// prints "hello, world" but doesn't return a value
+
+let user = getUser(firstName: "Sok", age: 18)
+print(user.firstName)
+print(user.age)
+
+
+// func getUser(firstName: String, age: Int) -> (firstName: String, age: Int) {
+//     return (firstName, age)
+// }
+
+// let user = getUser(firstName: "Sok", age: 18)
