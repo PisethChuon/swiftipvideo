@@ -1,6 +1,3 @@
-func sayHello() {
-    print("Hello")
-    
+func calTotal(_ x: Int, _ y: Int) {
+    return x + y
 }
-
-let greeting = sayHello
