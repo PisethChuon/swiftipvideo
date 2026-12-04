@@ -36,4 +36,6 @@ tenEight.width = 30.0
 let alsoTenEight = tenEight
 alsoTenEight.width = 29.0
 
-print(alsoTenEight.width)
+if tenEight === alsoTenEight {
+    print("...")
+}
