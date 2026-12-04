@@ -1,7 +1,10 @@
-func calculationDuration(_ min: Int, _ sec: Int) -> Int {
-    return min * 60 + sec
+struct Document {
+    var text: String
 }
 
-let durationCalculation: (Int, Int) -> Int = calculationDuration
-let result = durationCalculation(3, 30)
-print(result)
+var myDoc = Document(text: "Great new article")
+var friendDoc = myDoc
+
+friendDoc.text = "Blah blah blash"
+
+print(friendDoc.text)
