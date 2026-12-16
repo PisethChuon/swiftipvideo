@@ -6,3 +6,14 @@ enum CompassPoint {
 }
 
 var directionToHead = CompassPoint.west
+
+directionToHead = .south
+
+switch directionToHead {
+case .north:
+    print("north")
+case .south:
+    print("south")
+default:
+    break
+}
