@@ -4,3 +4,5 @@ enum CompassPoint {
     case east
     case west
 }
+
+var directionToHead = CompassPoint.west
