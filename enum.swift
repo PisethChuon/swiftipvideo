@@ -1,19 +1,26 @@
-enum CompassPoint {
-    case north
-    case south
-    case east
-    case west
+// enum CompassPoint {
+//     case north
+//     case south
+//     case east
+//     case west
+// }
+
+// var directionToHead = CompassPoint.west
+
+// directionToHead = .south
+
+// switch directionToHead {
+// case .north:
+//     print("north")
+// case .south:
+//     print("south")
+// default:
+//     break
+// }
+
+enum Beverage: CaseIterable {
+    case coffee, tea, juice
 }
 
-var directionToHead = CompassPoint.west
-
-directionToHead = .south
-
-switch directionToHead {
-case .north:
-    print("north")
-case .south:
-    print("south")
-default:
-    break
-}
+let numberOfChoices = Beverage.allCases.count
+print("\(numberOfChoices) bevarage avalibles")
