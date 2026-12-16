@@ -22,5 +22,9 @@ enum Beverage: CaseIterable {
     case coffee, tea, juice
 }
 
-let numberOfChoices = Beverage.allCases.count
-print("\(numberOfChoices) bevarage avalibles")
+// let numberOfChoices = Beverage.allCases.count
+// print("\(numberOfChoices) bevarage avalibles")
+
+for bevarage in Beverage.allCases {
+    print(bevarage)
+}
